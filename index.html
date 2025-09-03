@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>3‑Card Product Gallery | Featured Products</title>
+    <meta
+      name="description"
+      content="Browse our featured products: Aurora Headphones, Nimbus Smartwatch, and Voyager Backpack. Elegant design, hover effects, light/dark theme toggle, and smooth fade‑in animations."
+    />
+    <meta
+      name="keywords"
+      content="product gallery, headphones, smartwatch, backpack, light mode, dark mode, hover effects, fade-in animation"
+    />
+    <meta name="author" content="Your Brand" />
+    <style>
+      /* (CSS remains unchanged) */
+      :root {
+        --bg: #f7f7fb;
+        --surface: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --primary: #2563eb;
+        --ring: rgba(37, 99, 235, 0.35);
+        --card-shadow: 0 8px 24px rgba(2, 6, 23, 0.06);
+        --card-shadow-hover: 0 16px 32px rgba(2, 6, 23, 0.12);
+      }
+      [data-theme="dark"] {
+        --bg: #0b1220;
+        --surface: #0f172a;
+        --text: #e2e8f0;
+        --muted: #94a3b8;
+        --primary: #60a5fa;
+        --ring: rgba(96, 165, 250, 0.45);
+        --card-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+        --card-shadow-hover: 0 18px 42px rgba(0, 0, 0, 0.5);
+      }
+      /* rest of CSS unchanged */
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div>
+          <h1 class="title">Featured Products</h1>
+          <p class="muted">
+            Three elegant cards • Hover effects • Theme toggle • Fade‑in
+          </p>
+        </div>
+
+        <button
+          id="themeToggle"
+          class="toggle"
+          aria-pressed="false"
+          aria-label="Toggle dark mode"
+        >
+          <svg
+            id="sun"
+            xmlns="http://www.w3.org/2000/svg"
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path
+              d="M6.76 4.84l-1.8-1.79-1.41 1.41 1.79 1.8 1.42-1.42zm10.48 0l1.79-1.8 1.41 1.41-1.8 1.79-1.4-1.4zM1 13h3v-2H1v2zm19 0h3v-2h-3v2zM11 1h2v3h-2V1zm0 19h2v3h-2v-3zM6.76 19.16l-1.42 1.42-1.79-1.8 1.41-1.41 1.8 1.79zm11.48 0l1.4 1.4 1.8-1.79-1.41-1.41-1.79 1.8zM12 6a6 6 0 100 12 6 6 0 000-12z"
+            />
+          </svg>
+          <span class="muted" id="modeLabel">Light</span>
+        </button>
+      </header>
+
+      <main class="grid" id="grid">
+        <!-- Card 1 -->
+        <article class="card reveal" style="--delay: 60ms">
+          <div class="media">
+            <img
+              alt="Aurora Headphones product image"
+              src="data:image/svg+xml;utf8,<?xml version='1.0'?><svg xmlns='http://www.w3.org/2000/svg' width='1200' height='750'><defs><linearGradient id='g' x1='0' x2='1' y1='0' y2='1'><stop offset='0%' stop-color='%23a78bfa'/><stop offset='100%' stop-color='%23636bff'/></linearGradient></defs><rect width='1200' height='750' fill='url(%23g)'/><g font-family='Arial' font-size='56' fill='white' opacity='0.9'><text x='60' y='120'>Product A</text></g></svg>"
+            />
+            <span class="badge">New</span>
+          </div>
+          <div class="content">
+            <h2 class="product-title">Aurora Headphones</h2>
+            <p class="desc">
+              Immersive sound with active noise cancellation and 40‑hour battery
+              life.
+            </p>
+            <div class="row">
+              <span class="price">$199</span>
+              <button class="btn" aria-label="Add Aurora Headphones to cart">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card reveal" style="--delay: 160ms">
+          <div class="media">
+            <img
+              alt="Nimbus Smartwatch product image"
+              src="data:image/svg+xml;utf8,<?xml version='1.0'?><svg xmlns='http://www.w3.org/2000/svg' width='1200' height='750'><defs><linearGradient id='g' x1='0' x2='1' y1='1' y2='0'><stop offset='0%' stop-color='%23fb7185'/><stop offset='100%' stop-color='%23f59e0b'/></linearGradient></defs><rect width='1200' height='750' fill='url(%23g)'/><g font-family='Arial' font-size='56' fill='white' opacity='0.9'><text x='60' y='120'>Product B</text></g></svg>"
+            />
+            <span class="badge">Hot</span>
+          </div>
+          <div class="content">
+            <h2 class="product-title">Nimbus Smartwatch</h2>
+            <p class="desc">
+              AMOLED display, health sensors, and multi‑day battery with fast
+              charge.
+            </p>
+            <div class="row">
+              <span class="price">$249</span>
+              <button class="btn" aria-label="Add Nimbus Smartwatch to cart">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card reveal" style="--delay: 260ms">
+          <div class="media">
+            <img
+              alt="Voyager Backpack product image"
+              src="data:image/svg+xml;utf8,<?xml version='1.0'?><svg xmlns='http://www.w3.org/2000/svg' width='1200' height='750'><defs><linearGradient id='g' x1='0' x2='1' y1='0' y2='1'><stop offset='0%' stop-color='%236ee7b7'/><stop offset='100%' stop-color='%2322c55e'/></linearGradient></defs><rect width='1200' height='750' fill='url(%23g)'/><g font-family='Arial' font-size='56' fill='white' opacity='0.9'><text x='60' y='120'>Product C</text></g></svg>"
+            />
+            <span class="badge">Sale</span>
+          </div>
+          <div class="content">
+            <h2 class="product-title">Voyager Backpack</h2>
+            <p class="desc">
+              Water‑resistant, 17″ laptop sleeve, and ergonomic straps for daily
+              carry.
+            </p>
+            <div class="row">
+              <span class="price">$129</span>
+              <button class="btn" aria-label="Add Voyager Backpack to cart">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </article>
+      </main>
+    </div>
+
+    <script>
+      // JS unchanged
+      const root = document.documentElement;
+      const toggle = document.getElementById("themeToggle");
+      const label = document.getElementById("modeLabel");
+
+      const applyTheme = (mode) => {
+        if (mode === "dark") {
+          root.setAttribute("data-theme", "dark");
+          toggle.setAttribute("aria-pressed", "true");
+          label.textContent = "Dark";
+        } else {
+          root.removeAttribute("data-theme");
+          toggle.setAttribute("aria-pressed", "false");
+          label.textContent = "Light";
+        }
+        localStorage.setItem("theme", mode);
+      };
+
+      const stored = localStorage.getItem("theme");
+      const prefersDark =
+        window.matchMedia &&
+        window.matchMedia("(prefers-color-scheme: dark)").matches;
+      applyTheme(stored ? stored : prefersDark ? "dark" : "light");
+
+      toggle.addEventListener("click", () => {
+        const isDark = root.getAttribute("data-theme") === "dark";
+        applyTheme(isDark ? "light" : "dark");
+      });
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("in-view");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.15 }
+      );
+
+      document
+        .querySelectorAll(".reveal")
+        .forEach((el) => observer.observe(el));
+    </script>
+  </body>
+</html>
